@@ -8,13 +8,16 @@
 The features are:
 *  kanban-style dashboard which allows team members to see the state of every piece of work anytime.
 *  User-friendly Inbox helps us to keep track of important updates in Wrike.
-* We are able to view which team members or resources are available for a project and manage them.
+* We are able to view which team members or resources are 
+***
+available for a project and manage them.
 
 ### 2.Monday.com(https://monday.com/)
 The features are:
 * login page and category selection UI
 * Using a horizontal view, the task can be broken down into different tasks with different ways to show progress on the task.
 * line-through styled checklist.
+
 ### Features that we have proposed to develop:-
 * Graphical representation of activities.
 *
