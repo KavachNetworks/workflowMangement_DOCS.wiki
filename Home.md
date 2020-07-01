@@ -23,7 +23,8 @@ The features are:
 * Graphical representation of activities.
 * Instant notifications.
 * Attendance log.
-* 
+* Posting tasks and assignments
+* chatbox
 
 ***
 
