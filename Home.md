@@ -21,8 +21,9 @@ The features are:
 
 ### Features that we have proposed to develop:-
 * Graphical representation of activities.
+* todolist
 * Instant notifications.
-* Attendance log.
+* leave application
 * Posting tasks and assignments
 * chatbox
 * time tracking
