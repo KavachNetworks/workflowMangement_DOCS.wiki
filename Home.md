@@ -12,4 +12,4 @@ The features are:
 
 ### 2.Monday.com(https://monday.com/)
 The features are:
-* 
+* login page and category selection UI
