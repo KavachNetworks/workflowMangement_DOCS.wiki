@@ -24,3 +24,7 @@ The features are:
 * Instant notifications.
 * Attendance log.
 * 
+
+***
+
+### An article for our reference
