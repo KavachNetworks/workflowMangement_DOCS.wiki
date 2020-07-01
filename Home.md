@@ -4,7 +4,7 @@
 
 
 ## Similar Projects on the Internet
-### 1.wrike(https://www.wrike.com/)
+### 1.Wrike(https://www.wrike.com/)
 The features are:
 *  kanban-style dashboard which allows team members to see the state of every piece of work anytime.
 *  User-friendly Inbox helps us to keep track of important updates in Wrike.
