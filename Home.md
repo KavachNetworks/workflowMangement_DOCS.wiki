@@ -22,7 +22,8 @@ The features are:
 ### Features that we have proposed to develop:-
 * Graphical representation of activities.
 * todolist
-* Instant notifications.
+* dashboard(basic kanban style)
+* Instant notification.
 * leave application
 * Posting tasks and assignments
 * chatbox
