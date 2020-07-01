@@ -1,10 +1,13 @@
 # Workflow management
  This is a website which helps you in maintaining the sequence of operations, the work of a person or a group, the work of an organization of staff , or one or more simple and complex mechanisms.It can also be considered a view or representation of your real work.
+
+***
+
 ## Similar Projects on the Internet
 ### wrike(https://www.wrike.com/)
 The features are:
 *  kanban-style dashboard which allows team members to see the state of every piece of work anytime
-*  Userfriendly Inbox helps us to keep track of important updates in wrike.
+*  User-friendly Inbox helps us to keep track of important updates in Wrike.
 * We are able to view which team members or resources are available for a project and manage them
 
 ***
