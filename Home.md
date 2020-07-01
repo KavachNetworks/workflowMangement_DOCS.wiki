@@ -21,4 +21,6 @@ The features are:
 
 ### Features that we have proposed to develop:-
 * Graphical representation of activities.
-*
+* Instant notifications.
+* Attendance log.
+* 
