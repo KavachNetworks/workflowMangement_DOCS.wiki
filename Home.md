@@ -25,7 +25,7 @@ The features are:
 * dashboard(basic kanban style)
 * Instant notification.
 * leave application
-* Posting tasks and assignments and chatbox
+* Posting tasks and assignments and discussion forum
 * time tracking
 
 ***
