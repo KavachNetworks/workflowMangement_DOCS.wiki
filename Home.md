@@ -13,3 +13,4 @@ The features are:
 ### 2.Monday.com(https://monday.com/)
 The features are:
 * login page and category selection UI
+* Using a horizontal view, the task can be broken down into different tasks with different ways to show progress on the task.
