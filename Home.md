@@ -6,3 +6,6 @@ The features are:
 *  kanban-style dashboard which allows team members to see the state of every piece of work anytime
 *  Userfriendly Inbox helps us to keep track of important updates in wrike.
 * We are able to view which team members or resources are available for a project and manage them
+
+***
+Similar projects on Internet
