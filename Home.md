@@ -25,6 +25,7 @@ The features are:
 * Attendance log.
 * Posting tasks and assignments
 * chatbox
+* time tracking
 
 ***
 
