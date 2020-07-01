@@ -8,4 +8,3 @@ The features are:
 * We are able to view which team members or resources are available for a project and manage them
 
 ***
-Similar projects on Internet
